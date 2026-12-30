@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T12:44:53.401Z",
+  "generated_at": "2026-12-30T13:06:22.079Z",
   "items": {
     "problem:83": {
       "kind": "problem",
@@ -438,6 +438,19 @@
       "path": "math/0011-determinants-and-trace",
       "first_solved_at": "2026-12-30T12:44:50.796Z",
       "last_pushed_at": "2026-12-30T12:44:50.796Z"
+    },
+    "problem:92": {
+      "kind": "problem",
+      "id": "92",
+      "title": "Linear Regression - Power Grid Optimization",
+      "difficulty": "medium",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/92",
+      "path": "problems/0092-linear-regression-power-grid-optimization",
+      "first_solved_at": "2026-12-30T13:06:19.652Z",
+      "last_pushed_at": "2026-12-30T13:06:19.652Z",
+      "language": "python",
+      "lines": 34
     }
   }
 }
